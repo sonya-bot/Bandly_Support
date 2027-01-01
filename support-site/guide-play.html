@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Bandlyの曲をパートに分け、音量・速さ・キーを変えて聴く「分離/再生」タブの使い方です。">
+  <title>「分離/再生」の使い方｜Bandly</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">本文へ移動</a>
+  <header class="site-header"><div class="wrap header-inner">
+    <a class="brand" href="./"><img src="assets/favicon.svg" alt="" width="36" height="36">Bandly</a>
+    <nav class="site-nav" aria-label="メインナビゲーション"><a href="./">トップ</a><a href="guide.html">使い方</a><a href="support.html">FAQ・お問い合わせ</a><a href="privacy.html">プライバシー</a></nav>
+  </div></header>
+  <main id="main" class="wrap">
+    <nav class="tabs" aria-label="アプリのタブごとの使い方"><a href="guide-tuner.html">チューナー</a><a href="guide-play.html" aria-current="page">分離/再生</a><a href="guide-record.html">録音/再生</a><a href="guide-response.html">周波数特性</a><a href="guide-menu.html">メニュー</a></nav>
+    <div class="page-head"><p class="eyebrow">HOW TO USE</p><h1>「分離/再生」の使い方</h1><p class="lead">曲をパートに分け、音量・速さ・キーを変えて聴く「分離/再生」タブの使い方です。</p></div>
+    <div class="content steps">
+      <nav class="toc" aria-label="ページ内ナビゲーション"><a href="#import">取り込む</a><a href="#play">再生</a><a href="#mixer">ミキサー</a><a href="#chords">コード</a><a href="#practice">ループ・速さ・キー</a><a href="#export">書き出す</a><a href="#manage">曲の管理</a><a href="#trouble">困ったとき</a></nav>
+      <h2 id="import">曲を取り込む</h2>
+      <ol><li>「分離/再生」タブの「曲一覧」を押します。</li><li>右上の「＋（取り込む）」を押し、音声ファイルか、パート別の音源が入ったフォルダを選びます。</li><li>分離と解析が終わるまで待ちます。終わると再生できます。</li></ol><p>取り込める曲は10分までです。分離に使うモデルは、「メニュー」→「分離モデル」で変えられます（<a href="models.html">外部モデル追加ガイド</a>）。</p>
+      <figure class="shot wide"><img src="assets/media/play-songlist.webp" width="720" height="307" alt="曲一覧の画面上部。右上に取り込みの「＋」ボタンがある" loading="lazy"><figcaption>曲一覧の上部です。右上の「＋」から取り込みます。</figcaption></figure>
+
+      <h2 id="play">再生する</h2>
+      <div class="table"><table><thead><tr><th>操作</th><th>方法</th></tr></thead><tbody><tr><td>再生・一時停止</td><td>中央のボタンを押します。</td></tr><tr><td>先頭へ戻る・小節を移る</td><td>左右のボタンで、先頭・前の小節・次の小節へ移ります。</td></tr><tr><td>好きな位置から聴く</td><td>波形を押すか、再生位置のバーを動かします。</td></tr><tr><td>曲をくり返す</td><td>リピートのボタンを押します。</td></tr></tbody></table></div>
+      <h2 id="mixer">パートの音量を変える</h2>
+      <div class="demo"><div><p>上の切り替えで「ミキサー」を選びます。</p><ul><li><strong>音量：</strong>パートのフェーダーを上下に動かします。</li><li><strong>M（ミュート）：</strong>そのパートだけ消します。自分が演奏するパートを消すときに使います。</li><li><strong>S（ソロ）：</strong>そのパートだけを聴きます。</li></ul><p>点線のフェーダーは、曲に含まれないと判定されたパートです。実際には鳴っている場合は、曲の「⋯」→「パートの有無を修正」で使えるようにします。</p><p>パートが8つ以上ある曲では、ミキサーを横へスクロールできます。</p></div><figure class="shot"><video src="assets/media/play-mixer.mp4" poster="assets/media/play-mixer.webp" width="640" height="838" aria-label="再生中にボーカルのミュートを切り替えるミキサー画面の動画" muted loop playsinline controls preload="none"></video><figcaption>動画：「Vo」の「M」を押して、ボーカルを入れたり消したりしています（音なし）。</figcaption></figure></div>
+
+      <h2 id="chords">コードを見ながら弾く</h2>
+      <p>上の切り替えで「コード」を選ぶと、いまのコードと次のコード、キー・BPM・拍子を表示します。小節を押すと、その位置へ移ります。</p><p>コードや拍は自動の推定です。実際の演奏と異なる場合があります。</p>
+      <h2 id="practice">練習用に変える</h2>
+      <p>画面下の4つのボタンから設定します。</p><div class="table"><table><thead><tr><th>ボタン</th><th>できること</th></tr></thead><tbody><tr><td>ループ</td><td>聴きたい区間をくり返します。始めで「A」の「ここ」、終わりで「B」の「ここ」を押します。波形を長押しして、セクションを選ぶこともできます。</td></tr><tr><td>クリック</td><td>拍に合わせた音を鳴らします。「カウントイン」を入れると、1小節分のクリックの後に始まります。</td></tr><tr><td>キー</td><td>速さを変えずに、音の高さを半音ずつ変えます（上下12半音）。</td></tr><tr><td>速度</td><td>音の高さを変えずに、50〜150%で速さを変えます。推定したBPMが違うときも、ここで直せます。</td></tr></tbody></table></div>
+      <figure class="shot wide"><video src="assets/media/play-loop.mp4" poster="assets/media/play-loop.webp" width="720" height="508" aria-label="A-Bループで区間の終わりから始めに戻る波形の動画" muted loop playsinline controls preload="none"></video><figcaption>動画：「B」の区間が終わると、区間の始めに戻ってくり返します（音なし）。</figcaption></figure>
+
+      <h2 id="export">音声を書き出す</h2>
+      <ol><li>曲の「⋯」→「書き出し」を開きます。</li><li>「ミックス」か「パート別」を選びます。ミックスは、いまの音量・ミュート・ソロのまま1つのファイルにします。</li><li>形式（WAV・M4A）と範囲を選び、「書き出す」を押します。</li></ol><p>保存先は、「ファイル」アプリ →「このiPhone内」（iPadでは「このiPad内」）→「Bandly」→「書き出し」です。</p>
+      <h2 id="manage">曲を管理する</h2>
+      <ul><li><strong>曲名を変える：</strong>曲の「⋯」→「曲名の変更」</li><li><strong>別のモデルで分け直す：</strong>曲の「⋯」→「分離・解析し直す」</li><li><strong>削除する：</strong>曲の「⋯」→「削除」</li></ul><div class="note"><p>曲を削除すると、分離したパート・解析結果・その曲の録音テイクも削除されます。必要な音源は、先に書き出してください。</p></div>
+      <h2 id="trouble">うまくいかないとき</h2>
+      <div class="table"><table><thead><tr><th>症状</th><th>確認すること</th></tr></thead><tbody><tr><td>再生しても音が出ない</td><td>端末と接続機器の音量、上部の「出力」、ミュートとソロを確認します。</td></tr><tr><td>一部のパートだけ聴こえない</td><td>ほかのパートの「S」が入っていないか確認します。</td></tr><tr><td>クリックやコードが曲と合わない</td><td>「速度」でBPMを直します。</td></tr></tbody></table></div>
+      <p class="small">画面の名称はBandly 1.3.0のものです。解決しない場合は、<a href="support.html">FAQ・お問い合わせ</a>をご覧ください。</p>
+    </div>
+  </main>
+  <footer class="site-footer"><div class="wrap footer-inner"><p>Bandly 日本語サポート</p><div class="footer-links"><a href="./">トップ</a><a href="privacy.html">プライバシーポリシー</a></div></div></footer>
+  <script src="assets/media.js" defer></script>
+</body>
+</html>

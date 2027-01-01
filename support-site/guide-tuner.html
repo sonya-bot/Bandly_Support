@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Bandlyのギター・ベースの音を合わせる「チューナー」タブの使い方です。マイクの音から、いまの音の高さを表示します。">
+  <title>「チューナー」の使い方｜Bandly</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">本文へ移動</a>
+  <header class="site-header"><div class="wrap header-inner">
+    <a class="brand" href="./"><img src="assets/favicon.svg" alt="" width="36" height="36">Bandly</a>
+    <nav class="site-nav" aria-label="メインナビゲーション"><a href="./">トップ</a><a href="guide.html">使い方</a><a href="support.html">FAQ・お問い合わせ</a><a href="privacy.html">プライバシー</a></nav>
+  </div></header>
+  <main id="main" class="wrap">
+    <nav class="tabs" aria-label="アプリのタブごとの使い方"><a href="guide-tuner.html" aria-current="page">チューナー</a><a href="guide-play.html">分離/再生</a><a href="guide-record.html">録音/再生</a><a href="guide-response.html">周波数特性</a><a href="guide-menu.html">メニュー</a></nav>
+    <div class="page-head"><p class="eyebrow">HOW TO USE</p><h1>「チューナー」の使い方</h1><p class="lead">ギター・ベースの音を合わせる「チューナー」タブの使い方です。マイクの音から、いまの音の高さを表示します。</p></div>
+    <div class="content steps">
+      <nav class="toc" aria-label="ページ内ナビゲーション"><a href="#start">準備</a><a href="#tune">合わせる</a><a href="#settings">設定</a><a href="#octave">オクターブ</a><a href="#analysis">音の分析</a><a href="#trouble">困ったとき</a></nav>
+      <h2 id="start">最初の準備</h2>
+      <ol><li>「チューナー」タブを開きます。マイクの使用を確認されたら、許可します。</li><li>画面上部の「入力」で、使うマイクを確認します。</li><li>画面下の設定で「楽器」（ギター・ベース）と「チューニング」を選びます。レギュラー・半音下げ・全音下げなどがあります。</li></ol>
+      <h2 id="tune">チューニングする</h2>
+      <div class="demo"><div><ol><li>上の切り替えで「チューニング」を選びます。</li><li>弦を1本だけ弾きます。どの弦かは自動で判定します。</li><li>「低い — もう少し上げる」「高い — もう少し下げる」の案内に従って、ペグを回します。</li><li>「合っています」と表示されたら、次の弦へ進みます。合わせ終わった弦には「✓」が付きます。</li></ol><p><strong>別の弦と判定されるとき：</strong>合わせたい弦のボタンを押すと、その弦に固定できます。もう一度押すと自動に戻ります。</p></div><figure class="shot"><img src="assets/media/tuner-tune.webp" width="640" height="653" alt="5弦のAを弾き、目標より高いことを示すチューナー画面" loading="lazy"><figcaption>「高い — もう少し下げる」と出たときは、ペグをゆるめます。</figcaption></figure></div>
+
+      <h2 id="settings">設定を変える</h2>
+      <div class="table"><table><thead><tr><th>設定</th><th>できること</th></tr></thead><tbody><tr><td>基準ピッチ</td><td>「−」「＋」で1 Hzずつ変えます（430〜450 Hz）。</td></tr><tr><td>クロマチック</td><td>弦に関係なく、鳴っている音の名前とずれを表示します。ギター・ベース以外の楽器にも使えます。</td></tr><tr><td>完了音</td><td>音が合ったときに、短い音で知らせます。</td></tr></tbody></table></div>
+      <figure class="shot wide"><img src="assets/media/tuner-settings.webp" width="720" height="279" alt="楽器、チューニング、基準ピッチ、クロマチック、完了音の設定欄" loading="lazy"><figcaption>画面の下にある設定欄です。</figcaption></figure>
+
+      <h2 id="octave">オクターブを調整する</h2>
+      <p>開放弦と12フレットの音を比べて、サドルの位置が合っているかを確認します。</p><ol><li>上の切り替えで「オクターブ調整」を選びます。</li><li>測る弦を選び、開放弦を弾きます。</li><li>同じ弦の12フレットを押さえて弾きます。</li><li>結果を確認します。「合格」なら次の弦へ進みます。</li></ol><ul><li><strong>12フレットが高い：</strong>サドルをネックから離す方向へ動かします。</li><li><strong>12フレットが低い：</strong>サドルをネック側へ動かします。</li></ul><div class="note"><p>サドルは、弦をゆるめてから動かしてください。動かした後はチューニングし直し、「測り直す」でもう一度測ります。</p></div>
+      <h2 id="analysis">音の分析を見る</h2>
+      <p>画面を上へスワイプすると、2ページ目の「音の分析」を表示します。直近5秒の「音量」「音程のずれ」と、「倍音」を確認できます。「チューナーへ ↑」で戻ります。</p><p>iPadや横向きでは、チューナーと並べて表示します。</p>
+      <h2 id="trouble">うまくいかないとき</h2>
+      <div class="table"><table><thead><tr><th>症状</th><th>確認すること</th></tr></thead><tbody><tr><td>音を拾わない</td><td>端末の「設定」でBandlyのマイクを許可し、上部の「入力」で機器を確認します。</td></tr><tr><td>表示が安定しない</td><td>ほかの弦を押さえて止め、静かな場所で1音ずつ弾きます。</td></tr></tbody></table></div>
+      <p class="small">画面の名称はBandly 1.3.0のものです。解決しない場合は、<a href="support.html">FAQ・お問い合わせ</a>をご覧ください。</p>
+    </div>
+  </main>
+  <footer class="site-footer"><div class="wrap footer-inner"><p>Bandly 日本語サポート</p><div class="footer-links"><a href="./">トップ</a><a href="privacy.html">プライバシーポリシー</a></div></div></footer>
+</body>
+</html>

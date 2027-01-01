@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Bandlyの見た目、マイクやスピーカー、分離モデル、保存したデータなどを設定する「メニュー」タブの使い方です。">
+  <title>「メニュー」の使い方｜Bandly</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">本文へ移動</a>
+  <header class="site-header"><div class="wrap header-inner">
+    <a class="brand" href="./"><img src="assets/favicon.svg" alt="" width="36" height="36">Bandly</a>
+    <nav class="site-nav" aria-label="メインナビゲーション"><a href="./">トップ</a><a href="guide.html">使い方</a><a href="support.html">FAQ・お問い合わせ</a><a href="privacy.html">プライバシー</a></nav>
+  </div></header>
+  <main id="main" class="wrap">
+    <nav class="tabs" aria-label="アプリのタブごとの使い方"><a href="guide-tuner.html">チューナー</a><a href="guide-play.html">分離/再生</a><a href="guide-record.html">録音/再生</a><a href="guide-response.html">周波数特性</a><a href="guide-menu.html" aria-current="page">メニュー</a></nav>
+    <div class="page-head"><p class="eyebrow">HOW TO USE</p><h1>「メニュー」の使い方</h1><p class="lead">見た目、マイクやスピーカー、分離モデル、保存したデータなどを設定する「メニュー」タブの使い方です。</p></div>
+    <div class="content steps">
+      <nav class="toc" aria-label="ページ内ナビゲーション"><a href="#list">一覧</a><a href="#io">入出力</a><a href="#model">分離モデル</a><a href="#notify">通知</a><a href="#record">録音</a><a href="#storage">ストレージ</a><a href="#about">バージョン</a><a href="#trouble">困ったとき</a></nav>
+      <h2 id="list">項目とできること</h2>
+      <div class="demo"><div><div class="table"><table><thead><tr><th>項目</th><th>できること</th></tr></thead><tbody><tr><td>テーマ</td><td>画面の明るさ（ライト・ダークなど）を選びます。</td></tr><tr><td><a href="#io">入出力の詳細設定</a></td><td>マイクや出力先、音質を設定します。</td></tr><tr><td><a href="#model">分離モデル</a></td><td>曲の分け方を変えます。</td></tr><tr><td><a href="#notify">分離の完了を通知</a></td><td>分離が終わったことを知らせます。</td></tr><tr><td><a href="#record">録音設定</a></td><td>録音のずれや、画面の自動ロックを設定します。</td></tr><tr><td>書き出しの既定</td><td>書き出すときの形式などの初期値を決めます。</td></tr><tr><td><a href="#storage">使用量の確認と削除</a></td><td>保存容量を確認し、不要なデータを削除します。</td></tr><tr><td>クレジットとライセンス</td><td>使用している素材や技術の情報です。</td></tr><tr><td><a href="#about">このアプリについて</a></td><td>バージョンと診断情報を確認します。</td></tr></tbody></table></div></div><figure class="shot"><img src="assets/media/menu-list.webp" width="640" height="1147" alt="テーマ、入出力、分離、録音と書き出し、ストレージの項目が並ぶメニュー画面" loading="lazy"><figcaption>メニューの画面です。下へスクロールすると、残りの項目があります。</figcaption></figure></div>
+
+      <h2 id="io">マイクとスピーカーを設定する</h2>
+      <ol><li>「入出力の詳細設定」を開きます。</li><li>「入力」の「機器」で、使うマイクを選びます。</li><li>入力レベルを見ながら、「入力ゲイン」を調整します。調整できない機器もあります。</li><li>「出力」で、音を出す機器を選びます。</li></ol><ul><li><strong>使用マイク・録音のチャンネル数：</strong>内蔵マイクの位置や、モノラル・ステレオを選びます。</li><li><strong>音質と遅延：</strong>バッファを小さくすると遅れは減りますが、音が途切れやすくなります。</li><li><strong>機器ごとに設定を記憶：</strong>つなぎ直したときに、前の設定に戻します。</li></ul><p>録音中・測定中は、変更できない設定があります。</p>
+      <h2 id="model">分離モデルを選ぶ</h2>
+      <p>「分離モデル」で使うモデルを押します。次に取り込む曲から使われます。追加の方法は、<a href="models.html">外部モデル追加ガイド</a>と<a href="mvsep.html">MVSEP導入ガイド</a>をご覧ください。</p>
+      <h2 id="notify">完了の通知を切り替える</h2>
+      <p>「分離の完了を通知」を入れると、ほかのアプリを使っている間に分離が終わったとき、1曲ごとに知らせます。届かない場合は、「設定を開く」から通知を許可してください。</p>
+      <h2 id="record">録音の設定を変える</h2>
+      <ul><li><strong>録音の遅延補正：</strong>伴奏と録音がずれるときに調整します。「自動＋手動の微調整」か「手動のみ」を選ぶと、−50〜+50 msの範囲で1 msずつ変えられます。</li><li><strong>画面ロック防止：</strong>録音中などに、画面が自動で消えないようにします。</li></ul>
+      <h2 id="storage">使用量を確認して削除する</h2>
+      <ol><li>「使用量の確認と削除」を開き、種類ごとの使用量を確認します。</li><li>曲を削除するときは、曲の行を左へスワイプして「削除」を押します。</li><li>一時ファイルを消すときは、「一時ファイルを削除」を押します。分離済みの曲・録音・測定結果は消えません。</li></ol><div class="note"><p>曲を削除すると、分離したパート・解析結果・録音テイクも削除されます。</p></div><p>録音とメモは「録音/再生」タブ、測定結果は「周波数特性」タブの一覧で削除します。</p>
+      <h2 id="about">バージョンと診断情報を確認する</h2>
+      <p>「このアプリについて」でバージョンを確認できます。「診断情報」は、不具合を報告するときにコピーまたは共有できます。自動では送信しません。</p>
+      <h2 id="trouble">うまくいかないとき</h2>
+      <div class="table"><table><thead><tr><th>症状</th><th>確認すること</th></tr></thead><tbody><tr><td>機器が一覧に出ない</td><td>接続を確認し、つなぎ直します。</td></tr><tr><td>設定を変えられない</td><td>録音や測定を終えてから、もう一度お試しください。</td></tr></tbody></table></div>
+      <p class="small">画面の名称はBandly 1.3.0のものです。解決しない場合は、<a href="support.html">FAQ・お問い合わせ</a>をご覧ください。</p>
+    </div>
+  </main>
+  <footer class="site-footer"><div class="wrap footer-inner"><p>Bandly 日本語サポート</p><div class="footer-links"><a href="./">トップ</a><a href="privacy.html">プライバシーポリシー</a></div></div></footer>
+</body>
+</html>

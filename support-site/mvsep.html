@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="BandlyでMVSEPを使うための導入ガイド。アカウントの作成、APIキーの登録、分け方の選択、最初の分離、困ったときの対処をご案内します。">
+  <title>MVSEP導入ガイド｜Bandly</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">本文へ移動</a>
+  <header class="site-header"><div class="wrap header-inner">
+    <a class="brand" href="./"><img src="assets/favicon.svg" alt="" width="36" height="36">Bandly</a>
+    <nav class="site-nav" aria-label="メインナビゲーション"><a href="./">トップ</a><a href="guide.html">使い方</a><a href="support.html">FAQ・お問い合わせ</a><a href="privacy.html">プライバシー</a></nav>
+  </div></header>
+  <main id="main" class="wrap">
+    <div class="page-head"><p class="eyebrow">MVSEP GUIDE</p><h1>MVSEP導入ガイド</h1><p class="lead">MVSEPは、音源を外部サービスへ送信して分離する任意の機能です。アカウントの作成から、最初の曲を分離するまでをご案内します。</p></div>
+    <div class="content steps">
+      <nav class="toc" aria-label="ページ内ナビゲーション"><a href="#account">1. アカウント</a><a href="#key">2. APIキー</a><a href="#register">3. 登録</a><a href="#choose">4. 分け方</a><a href="#separate">5. 分離</a><a href="#cost">費用</a><a href="#trouble">困ったとき</a><a href="#remove">解除</a></nav>
+      <div class="note"><p><strong>用意するもの：</strong>ご自身のMVSEPアカウント、APIキー、インターネット接続。</p><p>同梱のBandly Baseだけを使う場合、この設定は必要ありません。</p></div>
+      <p class="small">画面の名称はBandly 1.3.0のものです。1.1.0〜1.2.0をお使いの方は、<a href="#older">以前のバージョンでの登録方法</a>をご覧ください。</p>
+
+      <h2 id="account">1. MVSEPのアカウントを作る</h2>
+      <ol><li><a href="https://mvsep.com/">MVSEP公式サイト</a>を開きます。</li><li>初めての方は「Create Account」から登録します。登録済みの方は「Login」からログインします。</li></ol>
+      <p>ログイン画面では、メールアドレスのほか、GoogleとGitHubのアカウントも選べます。</p>
+
+      <h2 id="key">2. APIキーをコピーする</h2>
+      <ol><li>Bandlyの「メニュー」→「分離モデル」→「MVSEP に接続」を開きます。</li><li>「MVSEP の API キーページを開く」を押し、手順1のアカウントでログインします。</li><li>ページの案内に従ってAPIキーをコピーします。</li><li>ページを閉じて、Bandlyに戻ります。</li></ol>
+      <div class="note"><p>APIキーは、パスワードと同じように扱ってください。他の人に見せたり、問い合わせメールに書いたりしないでください。</p></div>
+
+      <h2 id="register">3. Bandlyに登録する</h2>
+      <ol><li>「API キー」欄に、コピーしたキーを貼り付けます。</li><li>「追加」を押し、キーの確認が終わるまで待ちます。</li><li>外部モデルの一覧に「MVSep（吹奏楽）」と「MVSep（バンド）」が加わります。</li></ol>
+      <p>キーは端末のキーチェーンに保存します。この確認では、音源を送信しません。</p>
+
+      <h2 id="choose">4. 分け方を選ぶ</h2>
+      <div class="table"><table><thead><tr><th>分け方</th><th>分かれるパート</th><th>処理</th></tr></thead><tbody>
+        <tr><td>MVSep（吹奏楽）</td><td>トランペット・トロンボーン・ホルン・チューバ・サックス・フルート・クラリネット・その他</td><td>7件を順に実行</td></tr>
+        <tr><td>MVSep（バンド）</td><td>ボーカル・ドラム・ベース・ギター・ピアノ・その他</td><td>1件</td></tr>
+      </tbody></table></div>
+      <ol><li>使う方を一覧から開きます。</li><li>「使用可能」と表示されていることを確認し、「このモデルを使う」を押します。</li></ol>
+      <p>選んだ分け方は、次に取り込む曲から使われます。取り込み済みの曲に使うときは、「分離/再生」タブで曲の「⋯」→「分離・解析し直す」を選びます。</p>
+
+      <h2 id="separate">5. 曲を分離する</h2>
+      <ol><li>「分離/再生」タブ →「曲一覧」→「＋（取り込む）」から曲を選びます。</li><li>確認画面で、分離方法と費用の説明を読みます。</li><li>「確認して送信を開始」を押します。<strong>このボタンを押すまで、音源は送信されません。</strong></li><li>進み具合は、曲の「⋯」→「処理状況の確認」で確認できます。</li><li>結果の取得と再生準備が終わると、パートごとに再生できます。</li></ol>
+      <p>吹奏楽では、受付済みの分離はMVSEP側で進みますが、次の送信はBandlyを開いてから進みます。時間がかかるときは、ときどきBandlyを開いてください。</p>
+
+      <h2 id="cost">費用と回数</h2>
+      <p>料金と利用回数は、ご自身のMVSEPアカウントの設定によります。Bandlyでは、送信前に費用の見積もりを表示できません。有料の処理が有効かどうかを、先にMVSEPでご確認ください。</p>
+      <p>Premiumでないアカウントでは、MVSEPに同時に依頼できる処理は1件です。MVSEPのサイトで別の処理を行っている間は、待ち時間が発生する場合があります。</p>
+
+      <h2 id="trouble">うまくいかないとき</h2>
+      <div class="table"><table><thead><tr><th>表示・症状</th><th>確認すること</th></tr></thead><tbody>
+        <tr><td>APIキーの形式が正しくない</td><td>空白や改行が入っていないか確認し、貼り直します。</td></tr>
+        <tr><td>キーとして確認できない</td><td>MVSEPで現在のキーを確認し、コピーし直します。</td></tr>
+        <tr><td>「API キーの更新が必要」</td><td><a href="support.html#api-key">APIキーの更新手順</a>で、新しいキーに変更します。</td></tr>
+        <tr><td>「検査失敗」</td><td>通信環境を確認し、モデルの画面で「再検査する」を押します。</td></tr>
+        <tr><td>送信が受け付けられたか確認できない</td><td>先にMVSEPのサイトで履歴を確認します。再送すると、処理や費用が重複する場合があります。</td></tr>
+        <tr><td>処理が進まない</td><td>Bandlyを開いて前面に戻し、「処理状況の確認」で「再試行」を押します。</td></tr>
+      </tbody></table></div>
+      <h3>接続先サーバーについて</h3>
+      <p>モデルの画面の「詳細設定」で変更できますが、通常は「自動（標準）」のままお使いください。</p>
+      <h3>処理をやめるとき</h3>
+      <p>「この処理を取りやめる」を押しても、MVSEP側の処理は続く場合があります。取消や返金を保証する操作ではありません。アプリ内の処理記録を削除しても、MVSEP側の履歴は残ります。</p>
+
+      <h2 id="remove">接続を解除する</h2>
+      <p>「MVSep（吹奏楽）」と「MVSep（バンド）」の両方で「モデルを削除」を行うと、端末に保存したAPIキーも削除されます。MVSEPのアカウントと、サービス上の結果は削除されません。</p>
+
+      <h2 id="older">以前のバージョンでの登録方法</h2>
+      <p>1.1.0〜1.2.0では、手順2・3の代わりに次の操作を行います。</p>
+      <ol><li><a href="https://mvsep.com/user-api">MVSEPのAPIキーページ</a>でキーをコピーします。</li><li>「メニュー」→「分離モデル」→「外部モデルを取り込む」→「API キーで追加」を開きます。</li><li>サービス欄に「MVSep」、APIキー欄にキーを入力し、「追加」を押します。</li></ol>
+
+      <section class="contact"><h2 style="margin-top:0">関連する案内</h2><ul><li><a href="privacy.html#online">オンライン分離とAPIキーの取り扱い</a></li><li><a href="support.html#usage-rights">音源や外部モデルの利用条件</a></li><li><a href="https://mvsep.com/en/terms">MVSEPの利用規約</a></li><li><a href="support.html#contact">お問い合わせ</a></li></ul></section>
+    </div>
+  </main>
+  <footer class="site-footer"><div class="wrap footer-inner"><p>Bandly 日本語サポート</p><div class="footer-links"><a href="./">トップ</a><a href="privacy.html">プライバシーポリシー</a></div></div></footer>
+</body>
+</html>

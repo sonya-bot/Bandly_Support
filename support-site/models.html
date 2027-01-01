@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Bandlyに分離モデルを追加するためのガイド。モデルの選び方、ダウンロード、ファイルからの取り込み、曲の分離、困ったときの対処をご案内します。">
+  <title>外部モデル追加ガイド｜Bandly</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">本文へ移動</a>
+  <header class="site-header"><div class="wrap header-inner">
+    <a class="brand" href="./"><img src="assets/favicon.svg" alt="" width="36" height="36">Bandly</a>
+    <nav class="site-nav" aria-label="メインナビゲーション"><a href="./">トップ</a><a href="guide.html">使い方</a><a href="support.html">FAQ・お問い合わせ</a><a href="privacy.html">プライバシー</a></nav>
+  </div></header>
+  <main id="main" class="wrap">
+    <div class="page-head"><p class="eyebrow">MODEL GUIDE</p><h1>外部モデル追加ガイド</h1><p class="lead">分離モデルを追加すると、曲の分け方を変えられます。モデルの選び方から、追加したモデルで曲を分離するまでをご案内します。</p></div>
+    <div class="content steps">
+      <nav class="toc" aria-label="ページ内ナビゲーション"><a href="#choose">1. 選ぶ</a><a href="#add">2. 追加する</a><a href="#use">3. 使う</a><a href="#file">ファイルから追加</a><a href="#trouble">困ったとき</a><a href="#remove">元に戻す・削除</a><a href="#license">利用条件</a></nav>
+      <div class="note"><p><strong>迷ったら、追加は不要です。</strong>同梱のBandly Baseで、ボーカル・ドラム・ベース・ギター・ピアノ・ブラス・その他の7パートに分けられます。</p></div>
+
+      <h2 id="choose">1. モデルを選ぶ</h2>
+      <p>分けたいパートに合わせて選びます。</p>
+      <div class="table"><table><thead><tr><th>分けたい内容</th><th>モデル</th><th>追加方法</th></tr></thead><tbody>
+        <tr><td><strong>楽器を細かく分ける</strong><br>12パート</td><td>DeFormer-S（約100 MB）<br>DeFormer-M（約320 MB）<br>DeFormer-Paper（約317 MB）<br>DeFormer-Paper-Adv（約317 MB）</td><td>アプリ内でダウンロード</td></tr>
+        <tr><td><strong>基本の4つに分ける</strong><br>ボーカル・ドラム・ベース・その他</td><td>Stem Fission v1-Small（約1.13 GB）</td><td>アプリ内でダウンロード</td></tr>
+        <tr><td><strong>ギターとピアノも分ける</strong><br>6パート</td><td>HTDemucs 6-stem</td><td><a href="#file">ファイルから追加</a></td></tr>
+        <tr><td><strong>ギターとピアノも分ける</strong><br>6パート・オンライン</td><td>MVSep（バンド）</td><td><a href="mvsep.html">MVSEP導入ガイド</a></td></tr>
+        <tr><td><strong>吹奏楽の楽器に分ける</strong><br>8パート・オンライン</td><td>MVSep（吹奏楽）</td><td><a href="mvsep.html">MVSEP導入ガイド</a></td></tr>
+      </tbody></table></div>
+      <p>DeFormerの12パートは、ボーカル・ドラム・ベース・アコースティックギター・エレキギター・ピアノ・鍵盤・管楽器・音程のある打楽器・シタール・効果音・ストリングスです。</p>
+      <p>DeFormerの4つのモデルは、分かれるパートの種類が同じです。まず容量の小さいDeFormer-Sからお試しください。</p>
+      <h3>追加する前の確認</h3>
+      <ul><li><strong>OS：</strong>DeFormerとStem Fissionは、iOS 18以降が必要です。</li><li><strong>空き容量：</strong>上記の容量に加えて、500 MB以上の余裕が必要です。</li><li><strong>メモリ：</strong>3〜4 GB以上の空きメモリが必要なため、機種によっては分離できません。</li><li><strong>時間：</strong>分離には長い時間がかかる場合があります。最初は短い曲でお試しください。</li></ul>
+
+      <h2 id="add">2. モデルを追加する</h2>
+      <div class="demo"><div><p>DeFormerとStem Fissionの手順です（Bandly 1.3.0以降）。</p>
+      <ol><li>「メニュー」タブを開き、「分離モデル」を押します。</li><li>「外部モデル」の欄にある「モデルを追加」を押します。</li><li>一覧から、追加するモデルを選びます。</li><li>「ダウンロードして追加」を押します。Wi-Fiでの接続をおすすめします。</li><li>終わるまで、Bandlyを開いたままお待ちください。ダウンロードに続いて、検査が自動で行われます。</li><li>「使用可能」と表示されたら、追加は完了です。</li></ol></div><figure class="shot"><video src="assets/media/model-add.mp4" poster="assets/media/model-add.webp" width="640" height="972" aria-label="モデルを選び、ダウンロードと処理を経て使用可能になるまでの動画" muted loop playsinline controls preload="none"></video><figcaption>動画：DeFormer-Sを追加する流れです（待ち時間は早送り・音なし）。</figcaption></figure></div>
+
+      <h2 id="use">3. 追加したモデルで分離する</h2>
+      <p>追加しただけでは、分離に使うモデルは切り替わりません。</p>
+      <ol><li>同じ画面の「このモデルを使う」を押します。「選択中」に変われば、切り替えは完了です。</li><li>曲を分離します。<ul><li><strong>新しい曲：</strong>「分離/再生」タブ →「曲一覧」→「＋（取り込む）」から取り込みます。</li><li><strong>取り込み済みの曲：</strong>曲の「⋯」→「分離・解析し直す」を選びます。</li></ul></li></ol>
+      <figure class="shot wide"><img src="assets/media/model-use.webp" width="720" height="294" alt="「取り込み済み」のDeFormer-Sに「使用可能」と「このモデルを使う」が表示された画面" loading="lazy"><figcaption>追加が終わると表示されます。</figcaption></figure>
+
+      <h2 id="file">HTDemucs 6-stemをファイルから追加する</h2>
+      <p>HTDemucs 6-stemは、ご自身で用意したファイルを取り込みます。</p>
+      <ol><li><a href="https://huggingface.co/StemSplitio/htdemucs-6s-onnx/tree/main">配布ページ（StemSplitio／Hugging Face）</a>を開き、利用条件を確認します。</li><li>次のどちらか1つを、「ファイル」アプリに保存します。<ul><li><code>htdemucs_6s.onnx</code></li><li><code>htdemucs_6s_fp16weights.onnx</code></li></ul></li><li>Bandlyの「メニュー」→「分離モデル」→「モデルを追加」→「HTDemucs 6-stem」を開きます。</li><li>「ファイルから取り込む」を押し、保存したファイルを選びます。</li><li>「使用可能」と表示されたら、「このモデルを使う」を押します。</li></ol>
+      <p class="small">1.1.0〜1.2.0では、手順3・4の代わりに「分離モデル」→「外部モデルを取り込む」→「ファイルから」で選び、モデルの画面で「検査する」を押します。</p>
+
+      <h2 id="trouble">うまくいかないとき</h2>
+      <div class="table"><table><thead><tr><th>表示・症状</th><th>確認すること</th></tr></thead><tbody>
+        <tr><td>「ダウンロードして追加」を押せない</td><td>iOS 18以降か確認します。追加済みのモデルや、ほかのモデルの処理中も押せません。</td></tr>
+        <tr><td>ダウンロードできない</td><td>通信環境を確認し、時間をおいてもう一度お試しください。</td></tr>
+        <tr><td>空き容量が足りない</td><td>不要なデータを削除してから、やり直します。</td></tr>
+        <tr><td>「未検査」と表示される</td><td>分離中の曲が終わってから、「検査する」を押します。</td></tr>
+        <tr><td>空きメモリが足りない</td><td>ほかのアプリを閉じてやり直します。それでも表示される場合は、Bandly Baseをお使いください。</td></tr>
+        <tr><td>対応版と一致しない</td><td>「対応ファイル」に表示された名前のファイルを選びます。同じ名前でも、内容が異なるものは使えません。</td></tr>
+        <tr><td>分離結果が変わらない</td><td>分離済みの曲は自動では変わりません。曲の「⋯」→「分離・解析し直す」を選びます。</td></tr>
+      </tbody></table></div>
+
+      <h2 id="remove">元に戻す・削除する</h2>
+      <ul><li><strong>元のモデルに戻す：</strong>「分離モデル」の一覧で、Bandly Baseを選びます。</li><li><strong>モデルを削除する：</strong>「分離モデル」で追加したモデルを開き、「モデルを削除」を押します。分離済みの音源は残ります。</li></ul>
+
+      <h2 id="license">利用条件</h2>
+      <ul><li><strong>DeFormer：</strong>Metaが公開するモデルをBandly用に変換したものです。<strong>利用は非商用目的に限られます</strong>（<a href="https://creativecommons.org/licenses/by-nc/4.0/deed.ja">CC BY-NC 4.0</a>・<a href="https://huggingface.co/facebook/DeFormer">元のモデル</a>）。</li><li><strong>Stem Fission：</strong>Metaが公開するモデルをBandly用に変換したものです（MIT・<a href="https://huggingface.co/facebook/stem-fission">元のモデル</a>）。</li><li><strong>HTDemucs 6-stem：</strong>配布元と元のモデルの利用条件をご確認ください。配布ページの掲載は、利用の推奨や許諾の保証を意味しません。</li></ul>
+      <p>取り込む音源の権利については、<a href="support.html#usage-rights">音源や外部モデルの利用条件</a>をご覧ください。</p>
+    </div>
+  </main>
+  <footer class="site-footer"><div class="wrap footer-inner"><p>Bandly 日本語サポート</p><div class="footer-links"><a href="./">トップ</a><a href="privacy.html">プライバシーポリシー</a></div></div></footer>
+  <script src="assets/media.js" defer></script>
+</body>
+</html>
